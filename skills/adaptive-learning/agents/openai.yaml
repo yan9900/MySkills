@@ -1,0 +1,13 @@
+interface:
+  display_name: 自适应学习
+  short_description: 从已有知识出发，筛选教程、规划问题驱动的课程并独立验收与复习
+  default_prompt: 用 $adaptive-learning 根据我的已有知识和时间预算，先找教程，再安排第一项学习任务。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
