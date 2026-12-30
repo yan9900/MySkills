@@ -1,3 +1,10 @@
+---
+active_course: unknown
+current_milestone: unknown
+last_session: unknown
+last_skill_version: unknown
+---
+
 # 学习主页
 
 [[Profile]] · [[Index]] · [[Review]] · [[Improvements]]
